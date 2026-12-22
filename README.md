@@ -3,7 +3,7 @@
 **Dictée vocale pour Windows 10 et 11.** Un raccourci (Alt + W), tu parles, et le texte s'écrit là où tu étais en train
 d'écrire : Word, Outlook, navigateur, n'importe quelle application. Il reste aussi dans le presse-papiers.
 
-**[Télécharger Dicto.exe](https://github.com/Gadjoffrey/Dicto/releases/latest/download/Dicto.exe)** (version 2.1.2)
+**[Télécharger Dicto.exe](https://github.com/Gadjoffrey/Dicto/releases/latest/download/Dicto.exe)** (version 2.1.3)
 
 ![Accueil (thème clair)](captures/accueil-clair.png)
 
@@ -22,8 +22,8 @@ installées », Dicto.
 
 - **Dictée partout** : appui bref sur Alt + W pour écouter jusqu'au prochain appui, appui maintenu pour parler tant que la
   touche est enfoncée ; Échap annule. Aucune durée maximale : les longues dictées sont découpées aux pauses.
-- **Transcription de conversation** : clic droit sur l'icône, « Transcrire une conversation ». Ton micro et le son de
-  l'ordinateur sont transcrits en même temps, horodatés, puis réunis dans un fichier .md.
+- **Conversations** (visio, appel) : un clic sur la bulle de la pastille fait écouter aussi le son de l'ordinateur. Le
+  texte est collé avec qui parle, et un fichier .md est proposé.
 - **Coûts clairs** : chaque modèle de transcription ramené au prix d'une heure d'audio, ce que tu as vraiment payé, et
   ce que ta période aurait coûté avec chaque modèle ; consommation de ta clé OpenRouter visible dans la fenêtre.
 - **Historique et réécoute** : les dernières dictées se réécoutent et se retranscrivent avec le modèle de ton choix.
@@ -32,11 +32,11 @@ installées », Dicto.
 - **Mises à jour** : Dicto te prévient quand une nouvelle version est publiée ; « Télécharger » ouvre le fichier ici.
   Dicto ne télécharge ni ne lance jamais de programme tout seul.
 
+<img src="captures/pastilles.png" alt="Pastille de la dictée" width="541">
+
 ![Modèles et coûts comparables (thème sombre)](captures/modeles-sombre.png)
 
-![Conversations](captures/conversations-clair.png)
-
-![Pastilles de la dictée](captures/pastilles.png)
+![Conversation dans l'historique](captures/conversation-clair.png)
 
 ## Crédits
 
